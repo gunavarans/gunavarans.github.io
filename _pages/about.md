@@ -1,10 +1,12 @@
 ---
 permalink: /
 title: 👋 Hello There!
+seo_title: Gunavaran Brihadiswaran
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+  - /gunavaran-brihadiswaran.github.io/
 ---
 
 ![Image Description](images/home.jpeg)
